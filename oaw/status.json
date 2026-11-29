@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "steps": {
+    "render": "done",
+    "line_messaging": "@755tneje",
+    "line_login": "done",
+    "supabase_project": "tmeukvabxzpvbniqbgtp",
+    "database": "done",
+    "liff": "2012853896-5xblgEvi",
+    "supabase_secrets": "done",
+    "functions": "done",
+    "webhook": {
+      "success": true,
+      "status": 200,
+      "reason": "OK"
+    },
+    "owner_menu": "ready",
+    "liff_config": "done"
+  },
+  "finished_at": "2026-11-29T06:58:13.745Z",
+  "px": "oa826203",
+  "pages_url": "https://mia-ai131419.github.io/Tryit/",
+  "project_ref": "tmeukvabxzpvbniqbgtp",
+  "basic_id": "@755tneje",
+  "liff_url": "https://liff.line.me/2012853896-5xblgEvi"
+}
